@@ -1,0 +1,17 @@
+Abstract
+Recent studies on hypertension treatment have shown that lifestyle changes combined with medication are more effective than medication alone. A randomized controlled trial was conducted with 500 participants over 12 months.
+
+Introduction
+High blood pressure affects millions of people globally. This study aims to investigate the long-term effects of a high-potassium diet.
+
+Methods
+We recruited 500 patients with primary hypertension. Participants were randomly split into two groups. Group A received a standard ACE inhibitor and a high-potassium diet. Group B received only the ACE inhibitor.
+
+Results
+Group A showed a significant reduction in systolic blood pressure compared to Group B (p < 0.05). The average reduction was 12 mmHg.
+
+Discussion
+Our findings suggest that dietary interventions are crucial. However, the study has several limitations, including the small sample size and reliance on self-reported dietary intake. Further research is needed to generalize these findings.
+
+Conclusion
+In conclusion, combined therapy significantly improves blood pressure control. This study definitively proves that potassium is beneficial.

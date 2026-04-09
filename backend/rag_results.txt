@@ -1,0 +1,13 @@
+Indexed chunks: 2
+Q: What was the sample size?
+A: The study found a significant reduction in myocardial infarction incidents (p < 0.05) among patients taking Drug X compared to the placebo group. (confidence: 0.3, method: section_routed)
+
+Q: What is the conclusion of the study?
+A: Drug X is effective for reducing severity. Limitations: The sample size was relatively small. A study aiming to evaluate the efficacy of Drug X on myocardial infarction. Methods: A randomized controlled trial was conducted with 150 participants. Results: The study found a significant reduction in myocardial infarction incidents. (confidence: 0.152, method: extractive_rag)
+
+Q: Does Drug X reduce myocardial infarction?
+A: Based on my scan of the paper: A study aiming to evaluate the efficacy of Drug X on myocardial infarction. (confidence: 0.8, method: heuristic_fallback)
+
+Q: What is the capital of France?
+A: Based on my scan of the paper: A study aiming to evaluate the efficacy of Drug X on myocardial infarction. (confidence: 0.333, method: heuristic_fallback)
+

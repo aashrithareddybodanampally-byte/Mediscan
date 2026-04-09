@@ -1,0 +1,5 @@
+A study aiming to evaluate the efficacy of Drug X on myocardial infarction. 
+Methods: A randomized controlled trial was conducted with 150 participants. 
+Results: The study found a significant reduction in myocardial infarction incidents (p < 0.05) among patients taking Drug X compared to the placebo group. 
+Conclusion: Drug X is effective for reducing severity. 
+Limitations: The sample size was relatively small.
